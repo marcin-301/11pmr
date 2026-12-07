@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="11 PMR Cieszyn. Radiowa pasja, historia PMR i CB, 16 kanałów PMR446, sprzęt, anteny i wieczorne spotkania w eterze.">
+<meta property="og:title" content="11 PMR Cieszyn | Łączność • Pasja • Region">
+<meta property="og:description" content="Historia radiowej pasji w Cieszynie. PMR446, CB, 16 kanałów i wieczorne spotkania w eterze.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="Fale-nad-miastem.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="11PMR-logo-small.png">
+<title>11 PMR Cieszyn | Łączność • Pasja • Region</title>
+<style>
+:root{
+ --bg:#07111f;--panel:#0d1b2b;--panel2:#10243a;--text:#eef6ff;--muted:#a9bbce;
+ --blue:#20b8ff;--blue2:#79dcff;--orange:#ff9a32;--line:rgba(165,203,235,.16);--max:1180px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;color:var(--text);background:radial-gradient(ellipse at 12% 0%,rgba(17,107,170,.18),transparent 38rem),var(--bg);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(5,14,25,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.02em}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:13px;border:1px solid #20b8ff44;box-shadow:0 0 22px #20b8ff22}
+.brand-name{font-size:16px;line-height:1.2}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:750;letter-spacing:.16em;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:19px;color:#c8d7e6;font-size:13px;font-weight:650}
+.nav-links a:hover{color:var(--blue)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--panel);color:white;border-radius:10px;padding:9px 12px;cursor:pointer}
+.hero{min-height:680px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+ background:linear-gradient(90deg,rgba(3,10,19,.94) 0%,rgba(3,10,19,.78) 44%,rgba(3,10,19,.23) 100%),linear-gradient(0deg,rgba(7,17,31,.94),transparent 52%),url("Radia%20PMR%2011%20o%20zachodzie%20s%C5%82o%C5%84ca.png") center 48%/cover no-repeat}
+.hero:after{content:"";position:absolute;width:570px;height:570px;right:-145px;top:-110px;border:1px solid #20b8ff50;border-radius:50%;box-shadow:0 0 0 34px #20b8ff0b,0 0 0 76px #20b8ff08,0 0 80px #20b8ff20;pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:760px;padding:94px 0 105px}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:850}
+h1{font-size:clamp(48px,7vw,84px);line-height:1.01;letter-spacing:-.05em;margin:19px 0}
+h1 .accent{color:var(--orange);text-shadow:0 0 28px #ff9a3238}
+.lead{max-width:640px;color:#d0deec;font-size:clamp(16px,2vw,19px)}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;font-weight:800;font-size:14px;transition:.2s;cursor:pointer}
+.btn-primary{color:#04111f;background:linear-gradient(100deg,var(--blue),var(--blue2));box-shadow:0 8px 28px #20b8ff33}
+.btn-secondary{border:1px solid #dcefff59;background:#08142285}
+.btn:hover{transform:translateY(-2px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:17px;margin-top:34px;color:#d5e2ef;font-size:12px;font-weight:700}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px #ff9a3220,0 0 15px var(--orange)}
+section{padding:86px 0}
+.section-head{max-width:790px;margin-bottom:34px}
+.section-head h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.04em;line-height:1.12;margin:10px 0 12px}
+.section-head p,.muted{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.story p{color:#bdcbd9}
+.story strong{color:#f0f7ff}
+.about-photo{position:relative}
+.about-photo img{width:100%;height:430px;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 24px 70px #0005}
+.photo-tag{position:absolute;left:18px;bottom:18px;padding:9px 14px;border-radius:999px;background:#040d17d9;border:1px solid var(--line);font-size:12px}
+.quote{margin:27px 0 0;padding:20px 24px;border-left:3px solid var(--orange);background:linear-gradient(90deg,#ff9a3218,transparent);color:#eaf6ff;font-size:19px;font-weight:700;line-height:1.5}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:32px}
+.time-card{padding:21px;border:1px solid var(--line);border-radius:17px;background:#0d1b2bbd}
+.time-label{color:var(--orange);font-size:10px;letter-spacing:.16em;font-weight:900}
+.time-card h3{margin:8px 0 5px;font-size:18px}
+.time-card p{color:var(--muted);font-size:14px;margin:0}
+.evening{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:23px 26px;border:1px solid #ff9a3250;border-radius:19px;background:linear-gradient(110deg,#ff9a3217,#20b8ff0b 70%);margin-top:32px}
+.clock{width:56px;height:56px;display:grid;place-items:center;border-radius:16px;color:#07111f;background:linear-gradient(135deg,var(--orange),#ffd28b);font-size:25px;font-weight:950}
+.evening h3{margin:0 0 3px;font-size:20px}.evening p{margin:0;color:var(--muted);font-size:14px}
+.time-pill{white-space:nowrap;border:1px solid #ff9a326b;color:#ffc17a;background:#ff9a3214;border-radius:999px;padding:8px 13px;font-weight:850}
+.dark-section{background:linear-gradient(180deg,#0e2033b3,#07111f33);border-block:1px solid var(--line)}
+.radio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.radio-card{padding:26px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#10243a,#0b1928)}
+.radio-card h3{font-size:24px;margin:0 0 8px}.radio-card p{color:var(--muted);margin:0 0 18px}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.spec{padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:#0715228a}
+.spec b{display:block;color:var(--blue2);font-size:15px}.spec span{font-size:11px;color:var(--muted)}
+.note{margin-top:20px;padding:16px 18px;border:1px solid #20b8ff39;border-radius:14px;color:#c4d5e4;background:#20b8ff0b;font-size:13px}
+.channels-wrap{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
+.channels-top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px;border-bottom:1px solid var(--line);background:#10243a}
+.channels-top h3{font-size:22px;margin:0}.channels-top p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:460px}
+th,td{text-align:left;padding:11px 20px;border-bottom:1px solid var(--line)}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9eb4c9;background:#0a1826}
+td{font-variant-numeric:tabular-nums;font-size:14px}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#20b8ff0a}
+.channel-num{font-weight:850;color:#f5f9ff}.channel-frequency{font-weight:750;color:#c7eaff}
+.special-channel{background:linear-gradient(90deg,#ff9a3214,transparent)}
+.channel-tag{display:inline-block;padding:3px 8px;border-radius:999px;color:#ffc27d;background:#ff9a321b;border:1px solid #ff9a3240;font-size:10px;font-weight:850}
+.channel-11{background:linear-gradient(90deg,#20b8ff1f,#ff9a321a,transparent)}
+.channel-tag.channel-11{color:#e4f7ff;background:linear-gradient(90deg,#20b8ff29,#ff9a3226);border-color:#20b8ff70}
+.conventions{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:18px}
+.convention{padding:18px;border:1px solid var(--line);border-radius:15px;background:#0b1a29}
+.convention .ch{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:.12em}
+.convention h4{margin:6px 0;font-size:17px}.convention p{margin:0;color:var(--muted);font-size:13px}
+.disclaimer{margin-top:17px;padding:15px 18px;border-left:3px solid var(--orange);background:#ff9a320d;color:#c5d3df;font-size:13px}
+.etiquette{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.etiquette div{padding:16px;border:1px solid var(--line);border-radius:14px;background:#0b1a29}
+.etiquette b{display:block;font-size:14px;margin-bottom:4px}.etiquette span{color:var(--muted);font-size:12px}
+.equipment{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.equipment-card{overflow:hidden;border:1px solid var(--line);border-radius:19px;background:var(--panel)}
+.equipment-card img{width:100%;height:300px;object-fit:cover;transition:transform .5s}
+.equipment-card:hover img{transform:scale(1.035)}
+.card-copy{padding:22px 24px 25px}.card-copy h3{margin:0 0 7px;font-size:22px}.card-copy p{margin:0;color:var(--muted)}
+.antenna-banner{display:grid;grid-template-columns:.95fr 1.05fr;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--panel)}
+.antenna-banner img{width:100%;height:350px;object-fit:cover}
+.antenna-copy{padding:34px;align-self:center}.antenna-copy h3{font-size:29px;line-height:1.15;margin:8px 0}.antenna-copy p{color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-card{margin:0;position:relative;overflow:hidden;border-radius:17px;border:1px solid var(--line);background:var(--panel);cursor:zoom-in}
+.gallery-card img{width:100%;height:245px;object-fit:cover;transition:transform .45s}
+.gallery-card:hover img{transform:scale(1.045)}
+.gallery-card figcaption{position:absolute;inset:auto 0 0;padding:34px 16px 13px;background:linear-gradient(transparent,#02080fe8);font-weight:750}
+.cta{text-align:center;padding:60px 28px;border:1px solid #20b8ff3d;border-radius:24px;background:radial-gradient(ellipse at 50% 0%,#20b8ff26,transparent 65%),var(--panel)}
+.cta h2{font-size:clamp(30px,4vw,43px);margin:0 0 10px}.cta p{max-width:680px;margin:0 auto 24px;color:var(--muted)}
+.source-links{margin-top:24px;color:#93a9bc;font-size:12px;line-height:2}
+.source-links a{color:var(--blue2);text-decoration:underline;text-underline-offset:3px}
+footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}
+.footer-inner{display:flex;justify-content:space-between;gap:18px}.footer-inner strong{color:var(--text)}
+.lightbox{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:30px;background:rgba(1,6,12,.94)}
+.lightbox.open{display:flex}.lightbox img{max-width:min(1100px,88vw);max-height:82vh;object-fit:contain;border-radius:10px;box-shadow:0 25px 90px #0009}
+.lightbox button{position:absolute;border:1px solid #ffffff3d;background:#10243acc;color:white;border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:21px}
+.lightbox-close{top:22px;right:22px}.lightbox-prev{left:22px;top:50%;transform:translateY(-50%)}.lightbox-next{right:22px;top:50%;transform:translateY(-50%)}
+.lightbox-caption{position:absolute;bottom:18px;left:12px;right:12px;text-align:center;color:#e5f2ff;font-weight:700}
+@media(max-width:900px){.nav-links{gap:12px;font-size:12px}.etiquette,.conventions{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 28px)}
+ .nav{position:relative;min-height:66px}
+ .menu-btn{display:block;min-width:46px;min-height:46px;font-size:20px;line-height:1}
+ .nav-links{
+  display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:40;
+  padding:13px;background:rgba(8,21,34,.98);border:1px solid var(--line);
+  border-radius:15px;box-shadow:0 18px 45px #0009;backdrop-filter:blur(16px);
+  grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px;
+  max-height:calc(100dvh - 100px);overflow-y:auto
+ }
+ .nav-links.open{display:grid}
+ .nav-links a{
+  display:flex;align-items:center;min-height:46px;padding:10px 12px;
+  border:1px solid rgba(165,203,235,.13);border-radius:10px;
+  background:linear-gradient(145deg,#10243a,#0b1928);color:#e3f1ff;
+  font-size:13px;font-weight:750;line-height:1.25;transition:background .18s,border-color .18s
+ }
+ .nav-links a:hover,.nav-links a:focus-visible{background:#12304a;border-color:#20b8ff88;color:#fff;outline:none}
+ .hero{min-height:590px;background-position:58% center}.hero-content{padding:75px 0 85px}
+ .about-grid,.antenna-banner,.radio-grid{grid-template-columns:1fr}.about-photo img{height:300px}
+ .timeline,.conventions,.etiquette{grid-template-columns:1fr}.evening{grid-template-columns:auto 1fr;gap:14px}.time-pill{grid-column:1/-1;justify-self:start}
+ .equipment{grid-template-columns:1fr}.equipment-card img{height:250px}.antenna-banner img{height:260px}.antenna-copy{padding:25px}
+ .gallery{grid-template-columns:1fr}.gallery-card img{height:250px}.footer-inner{flex-direction:column}
+ section{padding:66px 0}.lightbox{padding:16px}.lightbox img{max-width:94vw;max-height:76vh}
+ .lightbox-prev{left:8px}.lightbox-next{right:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="#start" aria-label="11 PMR Cieszyn, strona główna">
+   <img src="11PMR-logo-small.png" alt="">
+   <span class="brand-name">11 PMR Cieszyn<small>ŁĄCZNOŚĆ • PASJA • REGION</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="#historia">Historia</a><a href="#pmr">PMR446</a><a href="#kanaly">Kanały</a><a href="#cb">CB</a><a href="#sprzet">Sprzęt</a><a href="#anteny">Anteny</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="start">
+ <div class="wrap"><div class="hero-content">
+  <div class="eyebrow">))) Cieszyn i okolice</div>
+  <h1>11 PMR<br><span class="accent">Cieszyn</span></h1>
+  <p class="lead">Łączy nas pasja do radia. Od pierwszych rozmów na PMR, przez sentymentalne łączności CB, aż po wieczorne wywołania, na które odpowiadają znajome głosy. To historia, która w Cieszynie wciąż trwa.</p>
+  <div class="actions"><a class="btn btn-primary" href="#historia">Poznaj naszą historię</a><a class="btn btn-secondary" href="#kanaly">Sprawdź kanały PMR</a></div>
+  <div class="hero-meta"><span><i class="pulse"></i> Radiowa społeczność</span><span>📍 Cieszyn i okolice</span><span>📻 PMR • CB</span><span>📡 CH 11 • 446,13125 MHz</span></div>
+ </div></div>
+</section>
+
+<section id="historia">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Skąd się to wszystko wzięło</div><h2>To nie zaczęło się od sprzętu.<br>Zaczęło się od ludzi.</h2><p>Za 11 PMR Cieszyn stoi coś więcej niż częstotliwość i radiotelefon. Stoją wspomnienia, znajomości i wyjątkowy moment, kiedy w eterze ktoś odpowiada.</p></div>
+  <div class="about-grid">
+   <div class="story">
+    <p>Moja przygoda z pasmami radiowymi zaczęła się już w najmłodszych latach. Pierwsze kroki stawiałem na <strong>PMR</strong>. Z czasem pojawiło się również <strong>CB radio</strong>, do którego do dziś czasem wracam. Nie tylko z praktycznego powodu, ale także z sentymentu do czasów, od których wszystko się zaczęło.</p>
+    <p>Przez wiele lat temat PMR przewijał się w Cieszynie. Szczególne miejsce w tych wspomnieniach zajmuje <strong>osiedle Piastowskie</strong>. To tam umawialiśmy się na wspólne wyjścia, a radiotelefony towarzyszyły nam podczas zabaw w policjantów i złodziei. Biegaliśmy po osiedlu, pozostając ze sobą w kontakcie. Radio dawało nam wtedy poczucie przygody, swobody i bycia częścią jednej ekipy.</p>
+    <p>Wielką inspiracją byli także radiowcy z innych miejscowości, między innymi z <strong>Żor</strong>. Ich rozbudowane, potężne stacje pokazywały, że świat łączności jest znacznie większy, niż mogliśmy sobie wyobrażać. To robiło niesamowite wrażenie i otwierało przed nami zupełnie nowy poziom radiowej pasji.</p>
+    <p>Przez lata w Cieszynie powstawały kolejne grupy i inicjatywy. Niektóre z czasem się rozpadały, ludzie zajmowali się innymi sprawami, a radiowa aktywność przygasała. A jednak temat wracał. Coś wciąż przyciągało nas z powrotem do radia. Może wspomnienia, może ciekawość, a może po prostu ta szczególna więź, którą potrafi stworzyć wspólna częstotliwość.</p>
+    <p>I jest jeszcze ten moment, który trudno porównać z czymkolwiek innym. Północ. Ktoś rzuca wywołanie w eter. Przez chwilę panuje cisza, po czym nagle odzywa się jedna osoba, druga, a za moment odpowiada kolejna. Kilka głosów, kilka radiotelefonów i świadomość, że gdzieś po drugiej stronie są ludzie, którzy właśnie słuchają. <strong>Właśnie dla takich chwil warto wracać na pasmo.</strong></p>
+    <div class="quote">Bo radio to nie tylko urządzenia i fale. To wspaniali ludzie, wspomnienia i głosy, które potrafią odezwać się nawet wtedy, gdy wydaje się, że w eterze panuje cisza.</div>
+   </div>
+   <div class="about-photo"><img src="Radia%20PMR%2011%20o%20zachodzie%20s%C5%82o%C5%84ca.png" alt="Radiotelefony PMR na tle zachodzącego słońca"><div class="photo-tag">Jedna częstotliwość. Wiele historii.</div></div>
+  </div>
+  <div class="timeline">
+   <article class="time-card"><div class="time-label">PIERWSZE KROKI</div><h3>PMR i osiedle Piastowskie</h3><p>Radiotelefony, wspólne zabawy, umówione spotkania i pierwsze doświadczenia z łącznością.</p></article>
+   <article class="time-card"><div class="time-label">NOWE INSPIRACJE</div><h3>CB i mocniejsze stacje</h3><p>Odkrywanie szerszego świata radia, inspiracje radiowcami z innych miejscowości i rozwijająca się pasja.</p></article>
+   <article class="time-card"><div class="time-label">WCIĄŻ W ETERZE</div><h3>Powroty i nocne wywołania</h3><p>Zmieniały się grupy i czasy, ale pozostała chęć nawiązania łączności i sprawdzenia, kto jest po drugiej stronie.</p></article>
+  </div>
+  <div class="evening"><div class="clock">20</div><div><h3>Wieczorne spotkania w eterze</h3><p>Najczęściej rozmowy i wywołania pojawiają się w okolicach godziny 20:00. To orientacyjna pora większej aktywności, a nie sztywny dyżur. Włącz radio, posłuchaj i sprawdź, kto jest na częstotliwości.</p></div><div class="time-pill">Około 20:00</div></div>
+ </div>
+</section>
+
+<section class="dark-section" id="pmr">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Łączność radiowa</div><h2>PMR446 — 16 kanałów, jeden eter.</h2><p>PMR446 to popularny system krótkodystansowej łączności radiowej. Poniżej przedstawiamy analogowy plan 16 kanałów wraz z częstotliwościami.</p></div>
+  <div class="radio-grid">
+   <article class="radio-card"><div class="eyebrow">PMR446</div><h3>Małe radio, wiele możliwości.</h3><p>W analogowej łączności PMR446 stosuje się modulację FM. Radiotelefony pracują w trybie simpleksowym: nadawanie i odbiór odbywają się na tej samej częstotliwości.</p>
+    <div class="specs"><div class="spec"><b>446,0–446,2 MHz</b><span>Zakres pasma</span></div><div class="spec"><b>16 kanałów</b><span>Plan analogowy</span></div><div class="spec"><b>12,5 kHz</b><span>Odstęp kanałowy</span></div><div class="spec"><b>FM</b><span>Modulacja analogowa</span></div></div>
+   </article>
+   <article class="radio-card" id="cb"><div class="eyebrow">CB RADIO</div><h3>Starsza szkoła, wciąż z klimatem.</h3><p>CB to pasmo, które dla wielu osób ma wyjątkowy charakter. Urządzenia CB typu PR27 są przeznaczone do pracy w zakresie 26,96–27,41 MHz. Polska czterdziestka ma własny układ częstotliwości kanałów, od 26,960 MHz na kanale 1 do 27,400 MHz na kanale 40. W zależności od urządzenia spotyka się AM, FM oraz SSB.</p>
+    <div class="specs"><div class="spec"><b>26,96–27,41 MHz</b><span>Zakres urządzeń PR27</span></div><div class="spec"><b>40 kanałów</b><span>Klasyczna czterdziestka</span></div><div class="spec"><b>AM / FM</b><span>Popularne tryby pracy</span></div><div class="spec"><b>SSB</b><span>W obsługujących je urządzeniach</span></div></div>
+    <div class="note">CB pozostaje też częścią naszej historii i sentymentu. Czasem warto wrócić do dawnych dźwięków eteru.</div>
+   </article>
+  </div>
+  <div class="note">Ważne: brak obowiązku uzyskania pozwolenia nie oznacza, że można nadawać dowolnym radiem. W PMR446 należy używać urządzeń zgodnych z wymaganiami dla tego pasma, między innymi z mocą do 500 mW ERP i anteną zintegrowaną. PMR446 jest przeznaczone dla urządzeń przenośnych, bez stacji bazowych i przemienników. Sprawdź zgodność konkretnego urządzenia przed nadawaniem.</div>
+ </div>
+</section>
+
+<section id="kanaly">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Plan kanałów</div><h2>16 kanałów PMR446</h2><p>Standardowe częstotliwości analogowych kanałów PMR446. Wyróżniliśmy także cztery oznaczenia i zwyczaje wywoławcze przekazane przez naszą społeczność.</p></div>
+  <div class="channels-wrap">
+   <div class="channels-top"><div><h3>PMR446 • analog FM</h3><p>Numery kanałów i częstotliwości w MHz</p></div><span class="channel-tag">16 CH</span></div>
+   <div class="table-scroll"><table>
+    <thead><tr><th>Kanał</th><th>Częstotliwość</th><th>Oznaczenie / zwyczaj wywoławczy</th></tr></thead>
+    <tbody>
+     <tr><td class="channel-num">01</td><td class="channel-frequency">446,00625</td><td>—</td></tr>
+     <tr><td class="channel-num">02</td><td class="channel-frequency">446,01875</td><td>—</td></tr>
+     <tr class="special-channel"><td class="channel-num">03</td><td class="channel-frequency">446,03125</td><td><span class="channel-tag">Ogólnopolskie wywołania*</span></td></tr>
+     <tr><td class="channel-num">04</td><td class="channel-frequency">446,04375</td><td>—</td></tr>
+     <tr><td class="channel-num">05</td><td class="channel-frequency">446,05625</td><td>—</td></tr>
+     <tr><td class="channel-num">06</td><td class="channel-frequency">446,06875</td><td>—</td></tr>
+     <tr class="special-channel"><td class="channel-num">07</td><td class="channel-frequency">446,08125</td><td><span class="channel-tag">Czechy*</span></td></tr>
+     <tr><td class="channel-num">08</td><td class="channel-frequency">446,09375</td><td>—</td></tr>
+     <tr><td class="channel-num">09</td><td class="channel-frequency">446,10625</td><td>—</td></tr>
+     <tr><td class="channel-num">10</td><td class="channel-frequency">446,11875</td><td>—</td></tr>
+     <tr class="special-channel channel-11"><td class="channel-num">11</td><td class="channel-frequency">446,13125</td><td><span class="channel-tag channel-11">11 PMR Cieszyn</span></td></tr>
+     <tr><td class="channel-num">12</td><td class="channel-frequency">446,14375</td><td>—</td></tr>
+     <tr class="special-channel"><td class="channel-num">13</td><td class="channel-frequency">446,15625</td><td><span class="channel-tag">Kraków*</span></td></tr>
+     <tr><td class="channel-num">14</td><td class="channel-frequency">446,16875</td><td>—</td></tr>
+     <tr><td class="channel-num">15</td><td class="channel-frequency">446,18125</td><td>—</td></tr>
+     <tr><td class="channel-num">16</td><td class="channel-frequency">446,19375</td><td>—</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+  <div class="conventions">
+   <article class="convention"><div class="ch">PMR 11</div><h4>11 PMR Cieszyn</h4><p>Lokalne oznaczenie naszej społeczności. Kanał, z którym identyfikujemy radiową aktywność w Cieszynie.</p></article>
+   <article class="convention"><div class="ch">PMR 03</div><h4>Ogólnopolskie wywołania*</h4><p>Kanał wskazany w przekazanej nam praktyce środowiskowej jako ogólnopolski kanał wywoławczy.</p></article>
+   <article class="convention"><div class="ch">PMR 07</div><h4>Czechy*</h4><p>Kanał kojarzony przez użytkowników z łącznością PMR po czeskiej stronie granicy.</p></article>
+   <article class="convention"><div class="ch">PMR 13</div><h4>Kraków*</h4><p>Kanał wskazany jako używany przez społeczność PMR w Krakowie.</p></article>
+  </div>
+  <div class="disclaimer">* To zwyczaje i oznaczenia środowiskowe, a nie urzędowy przydział kanałów do konkretnych krajów lub miast. Kanał 11 wyróżniamy jako lokalny znak naszej społeczności 11 PMR Cieszyn. Aktywność może się zmieniać. Przed wywołaniem posłuchaj, czy kanał jest wolny. Kody CTCSS i DCS nie tworzą nowych kanałów ani nie zmieniają częstotliwości nośnej.</div>
+  <div class="section-head" style="margin-top:38px;margin-bottom:16px"><div class="eyebrow">Dobra praktyka</div><h2 style="font-size:28px">Kultura w eterze ma znaczenie.</h2></div>
+  <div class="etiquette">
+   <div><b>🎧 Najpierw nasłuch</b><span>Sprawdź, czy kanał jest wolny, zanim rozpoczniesz wywołanie.</span></div>
+   <div><b>🎙️ Mów konkretnie</b><span>Przedstaw się i zostaw miejsce na odpowiedź innych osób.</span></div>
+   <div><b>🤝 Szanuj rozmówców</b><span>Nie zagłuszaj łączności i zachowuj życzliwy ton.</span></div>
+   <div><b>📡 Daj innym dojść do głosu</b><span>Wspólna częstotliwość jest dla wszystkich użytkowników.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark-section" id="sprzet">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">Sprzęt radiowy</div><h2>Technologia, która łączy.</h2><p>Radiotelefony, radiostacje i akcesoria, które tworzą nasz radiowy świat.</p></div>
+  <div class="equipment">
+   <article class="equipment-card"><img src="Hytera.png" alt="Radiotelefon Hytera"><div class="card-copy"><h3>Radiotelefony przenośne</h3><p>Mobilna łączność, wygoda użytkowania i sprzęt, który można mieć zawsze pod ręką.</p></div></article>
+   <article class="equipment-card"><img src="ICOM.png" alt="Radiostacja ICOM z mikrofonem"><div class="card-copy"><h3>Radiostacje i osprzęt</h3><p>Urządzenia bazowe, mikrofony i wyposażenie stanowiska radiowego.</p></div></article>
+   <article class="equipment-card"><img src="Stanowisko.png" alt="Stanowisko operatorskie 11 PMR Cieszyn"><div class="card-copy"><h3>Stanowisko operatorskie</h3><p>Miejsce, w którym spotykają się urządzenia, nasłuch i radiowa ciekawość.</p></div></article>
+   <article class="equipment-card"><img src="Zachod.png" alt="Radiotelefon podczas zachodu słońca"><div class="card-copy"><h3>Łączność w terenie</h3><p>Radiotelefony zabierane poza dom, w plener i na radiowe wypady.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="anteny">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">Instalacje antenowe</div><h2>Dobra łączność zaczyna się od anteny.</h2><p>Anteny i instalacje są ważną częścią radiowej przygody. Pozwalają poznawać możliwości sprzętu, warunki terenowe i szukać nowych dróg łączności.</p></div>
+  <div class="antenna-banner"><img src="anteny-dach.png" alt="Anteny radiowe zamontowane na dachu budynku"><div class="antenna-copy"><div class="eyebrow">Anteny i instalacje</div><h3>Wysokość, przestrzeń i zasięg.</h3><p>Fotografie instalacji antenowych i radiowych rozwiązań terenowych. Każda lokalizacja to nowe możliwości i nowe doświadczenia.</p></div></div>
+ </div>
+</section>
+
+<section class="dark-section" id="galeria">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">Galeria</div><h2>Nasza radiowa perspektywa.</h2><p>Sprzęt, miasto, anteny i chwile, w których najlepiej widać radiową pasję. Kliknij zdjęcie, aby zobaczyć je w powiększeniu.</p></div>
+  <div class="gallery">
+   <figure class="gallery-card"><img src="Fale-nad-miastem.png" alt="Fale radiowe nad miastem" loading="lazy"><figcaption>Fale radiowe nad miastem</figcaption></figure>
+   <figure class="gallery-card"><img src="Stanowisko.png" alt="Stanowisko radiowe 11 PMR Cieszyn" loading="lazy"><figcaption>Stanowisko radiowe</figcaption></figure>
+   <figure class="gallery-card"><img src="Radia%20PMR%2011%20o%20zachodzie%20s%C5%82o%C5%84ca.png" alt="Radiotelefony PMR podczas zachodu słońca" loading="lazy"><figcaption>Łączność w terenie</figcaption></figure>
+   <figure class="gallery-card"><img src="Miasto.png" alt="Nocna panorama miasta" loading="lazy"><figcaption>Cieszyn po zmroku</figcaption></figure>
+   <figure class="gallery-card"><img src="Zachod.png" alt="Radiotelefon Hytera na tle miasta" loading="lazy"><figcaption>Radiowa chwila</figcaption></figure>
+   <figure class="gallery-card"><img src="Antena%20X-50%20nad%20miastem%20o%20zachodzie%20s%C5%82o%C5%84ca.png" alt="Antena Diamond X-50 nad miastem o zachodzie słońca" loading="lazy"><figcaption>Antena Diamond X-50</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="kontakt">
+ <div class="wrap"><div class="cta"><div class="eyebrow">Do usłyszenia w eterze</div><h2>11 PMR Cieszyn</h2><p>Łączność • Pasja • Region. Nieważne, czy jesteś z nami od pierwszych zabaw na PMR, pamiętasz czasy CB, czy dopiero odkrywasz świat radiotelefonów. Najważniejsze, że po drugiej stronie jest ktoś, kto odpowie. Włącz radio, posłuchaj i odezwij się, gdy będzie ku temu dobra chwila.</p><a class="btn btn-primary" href="#kanaly">Sprawdź kanały PMR446</a></div>
+  <div class="source-links">Źródła informacji technicznych:
+   <a href="https://www.uke.gov.pl/akt/kampania-kontrolna-radiotelefonow,389.html" target="_blank" rel="noopener noreferrer">UKE: kontrola radiotelefonów</a> ·
+   <a href="https://www.etsi.org/deliver/etsi_en/303400_303499/303405/01.01.01_60/en_303405v010101p.pdf" target="_blank" rel="noopener noreferrer">ETSI EN 303 405: PMR446</a> ·
+   <a href="https://dziennikustaw.gov.pl/D2026000150001.pdf" target="_blank" rel="noopener noreferrer">Dziennik Ustaw: urządzenia PR27</a>.
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap footer-inner"><div><strong>11 PMR Cieszyn</strong><br>Łączność radiowa · Cieszyn i okolice</div><div>© <span id="year"></span> 11 PMR Cieszyn</div></div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+ <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij">×</button>
+ <button class="lightbox-prev" id="lightboxPrev" aria-label="Poprzednie zdjęcie">‹</button>
+ <img id="lightboxImage" src="" alt="">
+ <button class="lightbox-next" id="lightboxNext" aria-label="Następne zdjęcie">›</button>
+ <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+function setMenuOpen(open) {
+ navLinks.classList.toggle("open", open);
+ menuBtn.setAttribute("aria-expanded", String(open));
+ menuBtn.setAttribute("aria-label", open ? "Zamknij menu" : "Otwórz menu");
+ menuBtn.textContent = open ? "×" : "☰";
+}
+
+menuBtn.setAttribute("aria-controls", "navLinks");
+menuBtn.addEventListener("click", () => {
+ setMenuOpen(menuBtn.getAttribute("aria-expanded") !== "true");
+});
+navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenuOpen(false)));
+document.addEventListener("click", event => {
+ if (!navLinks.contains(event.target) && !menuBtn.contains(event.target)) setMenuOpen(false);
+});
+document.addEventListener("keydown", event => {
+ if (event.key === "Escape") setMenuOpen(false);
+});
+window.addEventListener("resize", () => {
+ if (window.innerWidth > 700) setMenuOpen(false);
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const galleryItems = Array.from(document.querySelectorAll(".gallery-card img"));
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+let currentImage = 0;
+function showImage(index) {
+ currentImage = (index + galleryItems.length) % galleryItems.length;
+ const item = galleryItems[currentImage];
+ lightboxImage.src = item.src;
+ lightboxImage.alt = item.alt;
+ lightboxCaption.textContent = item.closest("figure").querySelector("figcaption").textContent;
+}
+function openLightbox(index) {
+ showImage(index);
+ lightbox.classList.add("open");
+ document.body.style.overflow = "hidden";
+}
+function closeLightbox() {
+ lightbox.classList.remove("open");
+ document.body.style.overflow = "";
+}
+galleryItems.forEach((img,index) => img.closest("figure").addEventListener("click",() => openLightbox(index)));
+document.getElementById("lightboxClose").addEventListener("click",closeLightbox);
+document.getElementById("lightboxPrev").addEventListener("click",() => showImage(currentImage-1));
+document.getElementById("lightboxNext").addEventListener("click",() => showImage(currentImage+1));
+lightbox.addEventListener("click",event => { if(event.target===lightbox) closeLightbox(); });
+document.addEventListener("keydown",event => {
+ if(!lightbox.classList.contains("open")) return;
+ if(event.key==="Escape") closeLightbox();
+ if(event.key==="ArrowLeft") showImage(currentImage-1);
+ if(event.key==="ArrowRight") showImage(currentImage+1);
+});
+</script>
+</body>
+</html>
