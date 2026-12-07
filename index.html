@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="11 PMR Cieszyn. Historia radiowej pasji, łączność PMR i CB, sprzęt oraz anteny w Cieszynie i okolicach.">
+<title>11 PMR Cieszyn | Łączność • Pasja • Region</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2b;--panel2:#10243a;--text:#eef6ff;--muted:#a9bbce;--blue:#20b8ff;--orange:#ff9a32;--line:rgba(165,203,235,.16);--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 15% 0%,rgba(17,107,170,.18),transparent 38rem),var(--bg);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(5,14,25,.91);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.02em}.mark{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;color:#04111f;font-size:23px;background:linear-gradient(135deg,var(--blue),#8be4ff 55%,var(--orange));box-shadow:0 0 24px #20b8ff33}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.16em}.links{display:flex;gap:24px;color:#c8d7e6;font-size:14px}.links a:hover{color:var(--blue)}.menu{display:none;border:1px solid var(--line);background:var(--panel);color:white;border-radius:10px;padding:9px 12px}
+.hero{min-height:640px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(3,10,19,.94),rgba(3,10,19,.69) 48%,rgba(3,10,19,.2)),linear-gradient(0deg,rgba(7,17,31,.94),transparent 50%),url("Miasto.png") center/cover;border-bottom:1px solid var(--line)}.hero:after{content:"";position:absolute;width:550px;height:550px;right:-130px;top:-100px;border:1px solid #20b8ff44;border-radius:50%;box-shadow:0 0 0 35px #20b8ff09,0 0 0 75px #20b8ff08,0 0 80px #20b8ff20;pointer-events:none}.hero-content{position:relative;z-index:1;max-width:710px;padding:90px 0 110px}.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:800}h1{font-size:clamp(43px,7vw,78px);line-height:1.02;letter-spacing:-.045em;margin:18px 0}h1 span{color:var(--orange);text-shadow:0 0 28px #ff9a322e}.lead{max-width:610px;color:#d0deec;font-size:clamp(16px,2vw,19px)}.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;font-weight:750;font-size:14px;transition:.2s}.primary{color:#04111f;background:linear-gradient(100deg,var(--blue),#79dcff);box-shadow:0 8px 28px #20b8ff33}.secondary{border:1px solid #dcefff59;background:#08142273}.btn:hover{transform:translateY(-2px)}
+section{padding:86px 0}.head{max-width:760px;margin-bottom:34px}.head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.035em;line-height:1.12;margin:10px 0 12px}.head p,.copy p,.card p,.antenna-copy p,.story p,.cta p{color:var(--muted)}.about{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}.about-photo{position:relative}.about-photo img{width:100%;height:390px;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 24px 70px #0005}.tag{position:absolute;left:18px;bottom:18px;padding:9px 14px;border-radius:999px;background:#040d17d1;border:1px solid var(--line);font-size:12px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.feature{padding:18px;border:1px solid var(--line);border-radius:16px;background:#0d1b2bbd}.feature b{display:block;margin-bottom:5px}.feature span{color:var(--muted);font-size:13px}
+.dark{background:linear-gradient(180deg,#0e2033b3,#07111f33);border-block:1px solid var(--line)}.story-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.story p{font-size:16px}.story p strong{color:#eaf6ff}.story-photo img{width:100%;height:440px;object-fit:cover;border-radius:22px;border:1px solid var(--line)}.quote{margin:28px 0 0;padding:20px 24px;border-left:3px solid var(--orange);background:linear-gradient(90deg,#ff9a3214,transparent);color:#eaf6ff;font-size:19px;font-weight:650}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.time-card{padding:20px;border:1px solid var(--line);border-radius:16px;background:#0d1b2bbd}.time-card .number{font-size:12px;color:var(--orange);font-weight:850;letter-spacing:.15em}.time-card h3{margin:8px 0 5px;font-size:18px}.time-card p{margin:0;color:var(--muted);font-size:14px}
+.equipment{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{padding:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.equipment img{width:100%;height:300px;object-fit:cover;transition:transform .5s}.card:hover img{transform:scale(1.035)}.card-copy{padding:22px 24px 25px}.card h3{margin:0 0 7px;font-size:22px}.card p{margin:0}
+.antenna{display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:var(--panel)}.antenna img{width:100%;height:340px;object-fit:cover}.antenna-copy{padding:34px;align-self:center}.antenna-copy h3{font-size:28px;line-height:1.15;margin:8px 0}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:var(--panel)}.gallery figure:nth-child(1),.gallery figure:nth-child(4){grid-column:span 7}.gallery figure:nth-child(2),.gallery figure:nth-child(3),.gallery figure:nth-child(5){grid-column:span 5}.gallery img{width:100%;height:270px;object-fit:cover;transition:transform .45s}.gallery figure:hover img{transform:scale(1.04)}.gallery figcaption{position:absolute;inset:auto 0 0;padding:32px 16px 13px;background:linear-gradient(transparent,#02080fe8);font-weight:700}
+.cta{text-align:center;padding:58px 28px;border:1px solid #20b8ff3d;border-radius:24px;background:radial-gradient(ellipse at 50% 0%,#20b8ff26,transparent 65%),var(--panel)}.cta h2{font-size:clamp(30px,4vw,42px);margin:0 0 10px}.cta p{max-width:650px;margin:0 auto 24px}footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px}.foot b{color:var(--text)}
+@media(max-width:760px){.wrap{width:calc(100% - 28px)}.nav{min-height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:#081522;border-bottom:1px solid var(--line);flex-direction:column;gap:16px}.links.open{display:flex}.hero{min-height:570px;background-position:58% center}.hero-content{padding:76px 0 90px}.about,.story-layout,.antenna{grid-template-columns:1fr}.about-photo img{height:290px}.features,.timeline{grid-template-columns:1fr}.equipment{grid-template-columns:1fr}.equipment img{height:250px}.story-photo img{height:300px}.antenna img{height:260px}.antenna-copy{padding:25px}.gallery{display:block}.gallery figure{margin-bottom:14px}.gallery img{height:250px}.foot{flex-direction:column}section{padding:66px 0}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#start"><span class="mark">〰</span><span>11 PMR Cieszyn<small>ŁĄCZNOŚĆ • PASJA • REGION</small></span></a>
+<button class="menu" id="menuBtn" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+<nav class="links" id="navLinks"><a href="#historia">Nasza historia</a><a href="#sprzet">Sprzęt</a><a href="#anteny">Anteny</a><a href="#galeria">Galeria</a></nav>
+</div></header>
+<main>
+<section class="hero" id="start"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">))) Cieszyn i okolice</div><h1>Łączy nas<br><span>pasja do radia.</span></h1>
+<p class="lead">Od pierwszych rozmów na PMR, przez sentymentalne łączności CB, aż po nocne wywołania, na które niespodziewanie odpowiada kilka osób. To historia pasji, która w Cieszynie wciąż trwa.</p>
+<div class="actions"><a class="btn primary" href="#historia">Poznaj naszą historię</a><a class="btn secondary" href="#galeria">Zobacz galerię</a></div>
+</div></div></section>
+
+<section id="historia"><div class="wrap">
+<div class="head"><div class="eyebrow">Skąd się to wszystko wzięło</div><h2>To nie zaczęło się od sprzętu.<br>Zaczęło się od ludzi.</h2><p>Za 11 PMR Cieszyn stoi coś więcej niż częstotliwość i radiotelefon. Stoją wspomnienia, znajomości i ten wyjątkowy dreszcz, kiedy w eterze ktoś odpowiada.</p></div>
+<div class="story-layout">
+<div class="story">
+<p>Moja przygoda z pasmami radiowymi zaczęła się już w najmłodszych latach. Pierwsze kroki stawiałem na <strong>PMR</strong>. Z czasem pojawiło się także <strong>CB radio</strong>, które do dziś bywa używane. Nie tylko z praktycznego powodu, ale również z sentymentu do czasów, od których wszystko się zaczęło.</p>
+<p>Przez wiele lat temat PMR przewijał się w Cieszynie. Szczególne miejsce w tych wspomnieniach zajmuje osiedle Piastowskie. To właśnie tam umawialiśmy się na wspólne wyjścia, a radiotelefony towarzyszyły nam podczas zabaw w policjantów i złodziei. Biegaliśmy po osiedlu, pozostając ze sobą w kontakcie. Dla nas radio było wtedy czymś niezwykłym. Dawało poczucie przygody, swobody i bycia częścią jednej ekipy.</p>
+<p>Dużą inspiracją byli również radiowcy z innych miejscowości, między innymi z Żor. Ich rozbudowane, potężne stacje pokazywały, że świat łączności jest znacznie większy, niż mogło się wtedy wydawać. To robiło ogromne wrażenie i otwierało wyobraźnię na zupełnie nowy poziom radiowej pasji.</p>
+<p>Przez lata w Cieszynie powstawały kolejne grupy i inicjatywy. Niektóre z czasem się rozpadały, ludzie zajmowali się innymi sprawami, a radiowa aktywność przygasała. A jednak temat wracał. Coś wciąż przyciągało nas z powrotem do radia. Może wspomnienia, może ciekawość, a może po prostu ta szczególna więź, którą potrafi stworzyć wspólna częstotliwość.</p>
+<p>I jest jeszcze ten moment, który trudno porównać z czymkolwiek innym. Północ. Ktoś rzuca wywołanie w eter. Przez chwilę jest cisza, po czym nagle odzywa się jedna osoba, druga, a za moment odpowiada kolejna. Kilka głosów, kilka radiotelefonów i świadomość, że gdzieś po drugiej stronie są ludzie, którzy właśnie słuchają. <strong>Właśnie dla takich chwil warto wracać na pasmo.</strong></p>
+<div class="quote">Bo radio to nie tylko urządzenia i fale. To ludzie, wspomnienia i głosy, które potrafią odezwać się nawet wtedy, gdy wydaje się, że w eterze panuje cisza.</div>
+</div>
+<div class="story-photo"><img src="Radia%20PMR%2011%20o%20zachodzie%20s%C5%82o%C5%84ca.png" alt="Radiotelefony PMR na tle zachodzącego słońca"><div class="tag">Jedna częstotliwość. Wiele historii.</div></div>
+</div>
+<div class="timeline">
+<article class="time-card"><div class="number">PIERWSZE KROKI</div><h3>PMR i osiedle Piastowskie</h3><p>Radiotelefony, wspólne zabawy, umówione spotkania i pierwsze doświadczenia z łącznością.</p></article>
+<article class="time-card"><div class="number">NOWE INSPIRACJE</div><h3>CB i mocniejsze stacje</h3><p>Odkrywanie szerszego świata radia, inspiracje radiowcami z innych miejscowości i rozwijająca się pasja.</p></article>
+<article class="time-card"><div class="number">WCIĄŻ W ETERZE</div><h3>Powroty i nocne wywołania</h3><p>Zmieniały się grupy i czasy, ale pozostała chęć nawiązania łączności i sprawdzenia, kto jest po drugiej stronie.</p></article>
+</div>
+</div></section>
+
+<section class="dark" id="sprzet"><div class="wrap"><div class="head"><div class="eyebrow">Sprzęt radiowy</div><h2>Technologia, która łączy.</h2><p>Radiotelefony i urządzenia, które tworzą świat łączności radiowej.</p></div>
+<div class="equipment">
+<article class="card"><img src="Hytera.png" alt="Radiotelefon Hytera PMR 11"><div class="card-copy"><h3>Radiotelefony przenośne</h3><p>Mobilna łączność, wygoda użytkowania i sprzęt, który można mieć zawsze pod ręką.</p></div></article>
+<article class="card"><img src="ICOM.png" alt="Radiostacja ICOM z mikrofonem"><div class="card-copy"><h3>Radiostacje i osprzęt</h3><p>Urządzenia bazowe, mikrofony i wyposażenie stanowiska radiowego.</p></div></article>
+</div></div></section>
+
+<section id="anteny"><div class="wrap"><div class="head"><div class="eyebrow">Instalacje antenowe</div><h2>Dobra łączność zaczyna się od anteny.</h2><p>Anteny i instalacje są ważną częścią radiowej przygody. To one pozwalają eksperymentować, poznawać możliwości sprzętu i szukać nowych dróg łączności.</p></div>
+<div class="antenna"><img src="anteny-dach.png" alt="Anteny radiowe zamontowane na dachu budynku"><div class="antenna-copy"><div class="eyebrow">Anteny i instalacje</div><h3>Wysokość, przestrzeń i zasięg.</h3><p>Zdjęcia instalacji antenowych i radiowych rozwiązań terenowych. Każda lokalizacja to nowe możliwości i nowe doświadczenia.</p></div></div></div></section>
+
+<section class="dark" id="galeria"><div class="wrap"><div class="head"><div class="eyebrow">Galeria</div><h2>Nasza radiowa perspektywa.</h2><p>Sprzęt, miasto, anteny i chwile, w których najlepiej widać radiową pasję.</p></div>
+<div class="gallery">
+<figure><img src="Fale-nad-miastem.png" alt="11 PMR Cieszyn i fale radiowe nad miastem"><figcaption>Fale radiowe nad miastem</figcaption></figure>
+<figure><img src="Stanowisko.png" alt="Stanowisko radiowe 11 PMR Cieszyn"><figcaption>Stanowisko radiowe</figcaption></figure>
+<figure><img src="Radia%20PMR%2011%20o%20zachodzie%20s%C5%82o%C5%84ca.png" alt="Radiotelefony PMR podczas zachodu słońca"><figcaption>Łączność w terenie</figcaption></figure>
+<figure><img src="Miasto.png" alt="Panorama miasta z motywem 11 PMR Cieszyn"><figcaption>Cieszyn i radiowe fale</figcaption></figure>
+<figure><img src="Zachod.png" alt="Radiotelefon na tle miasta o zachodzie słońca"><figcaption>Radiowa chwila</figcaption></figure>
+</div></div></section>
+
+<section><div class="wrap"><div class="cta"><div class="eyebrow">11 PMR Cieszyn</div><h2>Łączność • Pasja • Region</h2><p>Nieważne, czy jesteś z nami od pierwszych zabaw na PMR, pamiętasz czasy CB, czy dopiero odkrywasz świat radiotelefonów. Najważniejsze, że po drugiej stronie jest ktoś, kto odpowie.</p><a class="btn primary" href="#start">Wróć na górę ↑</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>11 PMR Cieszyn</b><br>Łączność radiowa · Cieszyn i okolice</div><div>© <span id="year"></span> 11 PMR Cieszyn</div></div></footer>
+<script>
+const menuBtn=document.getElementById("menuBtn"),navLinks=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{const open=navLinks.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
